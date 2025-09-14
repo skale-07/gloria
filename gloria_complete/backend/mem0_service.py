@@ -20,13 +20,12 @@ logger = logging.getLogger(__name__)
 class Mem0Service:
     def __init__(self):
         self.client = None
-        # HARDCODED FOR TESTING
-        self.api_key = "m0-Nnf0NBGi9pLbGfm4wWmvb97IsAP3u9U07qcRllYF"
+        self.api_key = os.getenv("MEM0_API_KEY")
         self.config = {
             'vector_store': {
                 'provider': 'pinecone',
                 'config': {
-                    'api_key': "pcsk_2WZykc_FMp7dK6HvGqjdyveJLuqqQujco4FN1si1BDCQA2eMKbkFUdvpSqykkENCMkh3tt",
+                    'api_key': os.getenv("PINECONE_API_KEY"),
                     'environment': "us-east-1",
                     'index_name': "gloria"
                 }
@@ -35,7 +34,7 @@ class Mem0Service:
                 'provider': 'openai',
                 'config': {
                     'model': 'gpt-4',
-                    'api_key': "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"
+                    'api_key': os.getenv("OPENAI_API_KEY")
                 }
             }
         }

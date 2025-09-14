@@ -1,6 +1,11 @@
 from neo4j import GraphDatabase
+import os
 
-driver = GraphDatabase.driver('bolt://localhost:7687', auth=('neo4j', 'gloria123'))
+neo4jUrl = os.getenv("NEO4J_URL", "bolt://localhost:7687")
+neo4jUsername = os.getenv("NEO4J_USERNAME", "neo4j")
+neo4jPassword = os.getenv("NEO4J_PASSWORD")
+
+driver = GraphDatabase.driver(neo4jUrl, auth=(neo4jUsername, neo4jPassword))
 
 try:
     with driver.session() as s:

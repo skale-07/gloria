@@ -511,7 +511,7 @@ memory_cache = {}
 
 neo4jUrl = os.getenv("NEO4J_URL", "neo4j+s://ba91be75.databases.neo4j.io")
 neo4jUsername = os.getenv("NEO4J_USERNAME", "neo4j")
-neo4jPassword = os.getenv("NEO4J_PASSWORD", "BTawsLNEOdzmHNyZY0I52GL6cekh08irgeFemNU0eng")
+neo4jPassword = os.getenv("NEO4J_PASSWORD")
 neo4jDb = os.getenv("NEO4J_DATABASE", "neo4j")
 
 @app.route("/test_neo4j/<user_id>", methods=["GET"])

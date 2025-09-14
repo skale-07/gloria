@@ -39,8 +39,9 @@ def init_openai_client(api_key: str):
         logger.error(f"❌ Failed to initialize OpenAI client: {e}")
         openai_client = None
 
-# Initialize with hardcoded key for testing
-init_openai_client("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")
+# Initialize with environment variable
+import os
+init_openai_client(os.getenv("OPENAI_API_KEY"))
 
 @ai_bp.route('/chat', methods=['POST'])
 @require_auth

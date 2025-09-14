@@ -6,7 +6,7 @@ bp = Blueprint("theme_map", __name__, url_prefix="/api/patients")
 
 neo4jUrl = os.getenv("NEO4J_URL") or os.getenv("NEO4JURI") or "neo4j://localhost:7687"
 neo4jUsername = os.getenv("NEO4J_USERNAME", "neo4j")
-neo4jPassword = os.getenv("NEO4J_PASSWORD", "gloria123")
+neo4jPassword = os.getenv("NEO4J_PASSWORD")
 neo4jDb = os.getenv("NEO4J_DATABASE", "neo4j")
 
 @bp.get("/<patientId>/theme-map")

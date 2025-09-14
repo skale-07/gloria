@@ -3,7 +3,7 @@ from typing import Any, Dict, List, Tuple, Optional
 log = logging.getLogger("backend.mem0_service")
 
 MEM0_URL = os.getenv("MEM0_BASE_URL", "https://api.mem0.ai")
-MEM0_API_KEY = "m0-X0zskOMqjc6by57tRExNBpNjerWlY3Enz129KwHi"
+MEM0_API_KEY = os.getenv("MEM0_API_KEY")
 
 HEADERS = {
     "Authorization": f"Bearer {MEM0_API_KEY}" if MEM0_API_KEY else "",

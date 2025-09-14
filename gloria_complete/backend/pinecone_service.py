@@ -35,8 +35,7 @@ class PineconeService:
     
     def _initialize_openai(self):
         """Initialize OpenAI client for embeddings"""
-        # HARDCODED FOR TESTING
-        api_key = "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"
+        api_key = os.getenv("OPENAI_API_KEY")
         if not api_key:
             logger.warning("OpenAI API key not found - embeddings will be disabled")
             return
@@ -49,8 +48,7 @@ class PineconeService:
     
     def _initialize_pinecone(self):
         """Initialize Pinecone client and index"""
-        # HARDCODED FOR TESTING
-        api_key = "pcsk_2WZykc_FMp7dK6HvGqjdyveJLuqqQujco4FN1si1BDCQA2eMKbkFUdvpSqykkENCMkh3tt"
+        api_key = os.getenv("PINECONE_API_KEY")
         if not api_key:
             logger.warning("Pinecone API key not found - vector search will be disabled")
             return
