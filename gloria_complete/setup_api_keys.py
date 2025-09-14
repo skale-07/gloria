@@ -25,7 +25,7 @@ PINECONE_DIMENSIONS=1536
 # Neo4j Configuration (REQUIRED for graph features)
 NEO4J_URI=bolt://localhost:7687
 NEO4J_USERNAME=neo4j
-NEO4J_PASSWORD=gloria123
+NEO4J_PASSWORD=your_neo4j_password_here
 NEO4J_DATABASE=neo4j
 
 # Mem0 Configuration (REQUIRED for memory storage)
@@ -134,7 +134,7 @@ def show_api_setup_instructions():
     print("\n4. Neo4j Database:")
     print("   - Install Neo4j locally or use Neo4j AuraDB")
     print("   - Default local setup: bolt://localhost:7687")
-    print("   - Username: neo4j, Password: gloria123")
+    print("   - Username: neo4j, Password: your_neo4j_password_here")
     print("   - Update NEO4J_URI, NEO4J_USERNAME, NEO4J_PASSWORD in .env")
 
 def main():

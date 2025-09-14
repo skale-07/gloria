@@ -39,7 +39,7 @@ NEO4J_PASSWORD=password
 NEO4J_DATABASE=neo4j
 
 # Firebase Configuration (REQUIRED for user management)
-FIREBASE_PROJECT_ID=hackathon-test-42f76
+FIREBASE_PROJECT_ID=your_project_id
 # Add your Firebase service account key file as firebase-service-account.json
 
 # Flask Configuration

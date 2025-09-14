@@ -12,6 +12,9 @@
 config.py
 secrets.json
 firebase-config.json
+firebase-service-account.json
+*service-account*.json
+*credentials*.json
 
 # ================================
 # Python / Backend

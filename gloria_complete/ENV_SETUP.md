@@ -22,7 +22,7 @@ FIREBASE_SERVICE_ACCOUNT_PATH=./backend/firebase-service-account.json
 # Neo4j Configuration
 NEO4J_URI=bolt://localhost:7687
 NEO4J_USER=neo4j
-NEO4J_PASSWORD=gloria123
+NEO4J_PASSWORD=your_neo4j_password_here
 ```
 
 ## How to Set Up

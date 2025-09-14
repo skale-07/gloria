@@ -52,7 +52,7 @@ export MEMO_API_KEY="m0_your-key-here"
 ## Firebase Setup
 
 1. Go to https://console.firebase.google.com/
-2. Select your project (hackathon-test-42f76)
+2. Select your project (your-project-id)
 3. Go to Project Settings > Service Accounts
 4. Click "Generate new private key"
 5. Save the JSON file as `backend/firebase-service-account.json`
