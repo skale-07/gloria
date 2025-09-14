@@ -296,6 +296,7 @@ settings_local.py
 firebase-debug.log
 firestore-debug.log
 ui-debug.log
+firebase-service-account.json
 
 # Memory/Vector store files
 memories/
